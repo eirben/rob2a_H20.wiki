@@ -1,4 +1,4 @@
-Vélmenni I
+# Vélmenni I
 #  Verkefni 1 
 Færslur og snúningar,  vægi 25% af lokaeinkunn
 
