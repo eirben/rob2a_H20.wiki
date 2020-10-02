@@ -6,7 +6,7 @@
 * [Verkefni 1](https://github.com/eirben/rob2a_H20/blob/master/verkefni1/verkefni1.md)	Færslur og snúningar	25%
 * [Verkefni 2](https://github.com/eirben/rob2a_H20/blob/master/verkefni2/verkefni2.md)	Forrita fjarstýringu, sækja bolta 	15%
 * [Verkefni 3](https://github.com/eirben/rob2a_H20/blob/master/verkefni3/verkefni3.md)	Keyra án þess að rekast á (Sónar) og light sensor	15%
-* [Verkefni 4](verkefni4/verkefni4.md)	Fylgja línu 	20%
+* [Verkefni 4](https://github.com/eirben/rob2a_H20/blob/master/verkefni4/verkefni4.md)	Fylgja línu 	20%
 * [Verkefni 5](verkefni5/verkefni5.md)	Lokaverkefni á tölvubraut	25%
 
 ### Námsefni frá VEX og Carnegie Mellon háskólanum
